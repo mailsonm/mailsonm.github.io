@@ -144,6 +144,18 @@ Para demonstrar como todas essas peças se conectam na prática, desenvolvemos u
 | **BPM** | `116` |
 | **Length** | `03:10` |
 
+<div class="audio-player-box">
+  <div class="audio-player-header">
+    <span class="audio-player-title">🎧 O Lobo Branco de Rívia (pt-BR)</span>
+    <span class="audio-player-badge">Google Lyria 3.5</span>
+  </div>
+  <p class="audio-player-meta">Ouça o resultado final gerado com o prompt técnico de Dark Slavic Folk, minstrel vocals e hurdy-gurdy:</p>
+  <audio controls preload="metadata">
+    <source src="../../assets/audio/o-lobo-branco-de-rivia.mp3" type="audio/mpeg">
+    Seu navegador não suporta a reprodução de áudio HTML5.
+  </audio>
+</div>
+
 ---
 
 ### 2. 📜 Letra Completa Estruturada (Lyrics com Metatags)

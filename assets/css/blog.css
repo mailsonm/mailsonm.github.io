@@ -487,6 +487,64 @@
   font-style: italic;
 }
 
+/* --------------------------------------------------------------------------
+   Audio Player Box
+   -------------------------------------------------------------------------- */
+.audio-player-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.5rem;
+  margin: 2rem 0;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.audio-player-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.audio-player-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.audio-player-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  background: var(--accent-glow);
+  color: var(--accent);
+  border-radius: 9999px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.audio-player-meta {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.audio-player-box audio {
+  width: 100%;
+  height: 42px;
+  outline: none;
+  border-radius: var(--radius-sm);
+}
+
 .prose p {
   margin-bottom: 1.5rem;
 }
