@@ -121,7 +121,7 @@
           <div class="time-meta">
             <time datetime="2026-12-12" itemprop="datePublished">12 de Dezembro de 2026</time>
             <span class="meta-separator">•</span>
-            <span class="read-duration">16 min de leitura</span>
+            <span class="read-duration">17 min de leitura</span>
           </div>
         </div>
       </header>
@@ -292,7 +292,15 @@ Basta adicionar o bloco oficial do <code>colab-mcp</code> no seu <code>mcp_confi
 <figure class="post-figure">
   <img src="../../assets/img/posts/colab-notebook-comfyui-studio.webp" alt="Notebook ComfyUI Colab Studio rodando no Google Colab com formulários interativos para Drive, modelos e duplo túnel" loading="lazy">
   <figcaption>Figura 2: Estrutura modular por etapas no Google Colab (Drive, ComfyUI + Consistência, Downloader Turbo com aria2c e Inicialização com detecção automática de VRAM).</figcaption>
-</figure><p>Se você quiser testar rápido o modelo <strong>Krea 2 Turbo INT8</strong> (que entrega altíssimo realismo e velocidade em apenas <strong>8 passos</strong> na GPU T4 gratuita), baixe os 3 arquivos oficiais usando <code>aria2c</code> em 16 conexões simultâneas:</p>
+</figure><blockquote>
+<p>📦 <strong>Notebook Pronto para Usar (<code>ComfyUI_Colab_Studio.ipynb</code>):</strong>
+Você não precisa montar as células do zero! Disponibilizei o notebook completo e testado (Etapas 1 a 6, já com integração ao Drive, nós de consistência, ComfyArt, CreativeField e pacote automático do Krea 2 Turbo INT8):</p>
+<ul>
+<li>⚡ <strong><a href="https://colab.research.google.com/github/mailsonm/mailsonm.github.io/blob/main/assets/downloads/ComfyUI_Colab_Studio.ipynb">Abrir direto no Google Colab (1 clique)</a></strong> — abre na hora no seu Colab sem precisar fazer upload manual;</li>
+<li>⬇️ <strong><a href="../../assets/downloads/ComfyUI_Colab_Studio.ipynb">Baixar <code>ComfyUI_Colab_Studio.ipynb</code></a></strong> — para salvar uma cópia local ou subir diretamente no seu Google Drive.</li>
+</ul>
+</blockquote>
+<p>Se você quiser testar rápido o modelo <strong>Krea 2 Turbo INT8</strong> (que entrega altíssimo realismo e velocidade em apenas <strong>8 passos</strong> na GPU T4 gratuita), baixe os 3 arquivos oficiais usando <code>aria2c</code> em 16 conexões simultâneas:</p>
 <pre><code class="hljs language-bash"><span class="hljs-comment"># 1. Modelo de Difusão (INT8 ConvRot - ~12.6 GB)</span>
 aria2c -c -x 16 -s 16 -k 1M \
   <span class="hljs-string">&quot;https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors&quot;</span> \

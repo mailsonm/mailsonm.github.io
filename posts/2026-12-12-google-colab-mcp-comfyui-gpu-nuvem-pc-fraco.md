@@ -201,6 +201,11 @@ Para não precisar baixar modelos de 10 GB toda vez que abrir uma sessão, a mel
   <figcaption>Figura 2: Estrutura modular por etapas no Google Colab (Drive, ComfyUI + Consistência, Downloader Turbo com aria2c e Inicialização com detecção automática de VRAM).</figcaption>
 </figure>
 
+> 📦 **Notebook Pronto para Usar (`ComfyUI_Colab_Studio.ipynb`):**
+> Você não precisa montar as células do zero! Disponibilizei o notebook completo e testado (Etapas 1 a 6, já com integração ao Drive, nós de consistência, ComfyArt, CreativeField e pacote automático do Krea 2 Turbo INT8):
+> - ⚡ **[Abrir direto no Google Colab (1 clique)](https://colab.research.google.com/github/mailsonm/mailsonm.github.io/blob/main/assets/downloads/ComfyUI_Colab_Studio.ipynb)** — abre na hora no seu Colab sem precisar fazer upload manual;
+> - ⬇️ **[Baixar `ComfyUI_Colab_Studio.ipynb`](../../assets/downloads/ComfyUI_Colab_Studio.ipynb)** — para salvar uma cópia local ou subir diretamente no seu Google Drive.
+
 Se você quiser testar rápido o modelo **Krea 2 Turbo INT8** (que entrega altíssimo realismo e velocidade em apenas **8 passos** na GPU T4 gratuita), baixe os 3 arquivos oficiais usando `aria2c` em 16 conexões simultâneas:
 
 ```bash
